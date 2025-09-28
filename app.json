@@ -1,0 +1,27 @@
+{
+    "expo": {
+      "name": "react-native-expo-starter",
+      "slug": "react-native-expo-starter",
+      "version": "1.0.0",
+      "orientation": "portrait",
+      "scheme": "myapp",
+      "userInterfaceStyle": "automatic",
+      "newArchEnabled": false,
+      "ios": {
+        "supportsTablet": true
+      },
+      "web": {
+        "bundler": "metro",
+        "output": "single"
+      },
+      "plugins": ["expo-router"],
+      "experiments": {
+        "typedRoutes": true
+      },
+      "extra": {
+        "eas": {
+          "projectId": "YOUR_EAS_PROJECT_ID"
+        }
+      }
+    }
+  }
